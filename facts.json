@@ -1,0 +1,63 @@
+{
+  "n": 5110,
+  "n_stroke": 249,
+  "pct_stroke": 4.87279843444227,
+  "bmi_missing": 201,
+  "bmi_missing_stroke": 40,
+  "pct_stroke_bmi_missing": 19.900497512437813,
+  "pct_stroke_bmi_ok": 4.257486249745366,
+  "dup": 0,
+  "under2": 120,
+  "smoke_unknown": 1544,
+  "gender_other": 1,
+  "age_min": 0.08,
+  "age_max": 82.0,
+  "age_mean": 43.226614481409,
+  "glu_mean": 106.1476771037182,
+  "glu_median": 91.88499999999999,
+  "glu_max": 271.74,
+  "bmi_mean": 28.893236911794666,
+  "bmi_max": 97.6,
+  "n_train": 4088,
+  "n_train_stroke": 199,
+  "n_test": 1022,
+  "n_test_stroke": 50,
+  "baseline_acc": 0.9510763209393347,
+  "bmi_before_mean": 28.922179683512,
+  "bmi_after_mean": 28.91191291585127,
+  "bmi_before_median": 28.0,
+  "bmi_after_median": 28.3,
+  "spw": 19.542713567839197,
+  "box_tidwell": {
+    "age": 0.1792905197000585,
+    "avg_glucose_level": 0.37586261411764266,
+    "bmi": 0.28656140316306555
+  },
+  "age_q": {
+    "0": [
+      24.0,
+      43.0,
+      59.0
+    ],
+    "1": [
+      59.0,
+      71.0,
+      78.0
+    ]
+  },
+  "glu_q3": {
+    "0": 112.83,
+    "1": 196.71
+  },
+  "friedman_chi2": 47.74400000000003,
+  "friedman_p": 1.0671681056290228e-09,
+  "best_resampling": {
+    "DT": "Baseline",
+    "KNN": "Borderline-SMOTE",
+    "LR": "SMOTE",
+    "RF": "ClassWeight",
+    "XGB": "ClassWeight"
+  },
+  "age_sd_train": 22.59405159481372,
+  "glu_sd_train": 45.254116442480864
+}
