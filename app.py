@@ -1,5 +1,5 @@
 import streamlit as st
-from ui import inject_css, sidebar_brand
+from ui import css
 
 st.set_page_config(
     page_title="Cek Stroke · Deteksi Dini Risiko Stroke",
