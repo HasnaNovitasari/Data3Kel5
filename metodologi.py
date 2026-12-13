@@ -62,5 +62,5 @@ st.markdown("## Library")
 libs = ["streamlit", "pandas", "numpy", "scikit-learn", "imbalanced-learn", "xgboost", "plotly", "scipy"]
 st.markdown(" · ".join(f"`{l} {version(l)}`" for l in libs))
 st.caption("Model disimpan dengan scikit-learn 1.6.1 (sama dengan versi di Google Colab saat notebook dijalankan) agar hasilnya identik.")
-ui.next_page("views/data.py", "Lihat Data")
+ui.next_page("model.py", "Perbandingan Model")
 ui.footer()
