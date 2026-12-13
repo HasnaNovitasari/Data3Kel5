@@ -45,5 +45,5 @@ ui.steps([("Ikuti menu dari atas ke bawah", "Urutannya mengikuti alur cerita: ke
 
 ui.insight("Dari 5.110 pasien, hanya 249 yang stroke. Karena itu, keberhasilan model di sini diukur dari "
            "<b>berapa pasien stroke yang tertangkap</b>, bukan dari berapa persen tebakannya benar.")
-ui.next_page("views/profil.py", "Profil Pasien")
+ui.next_page("profil.py", "Profil Pasien")
 ui.footer()
