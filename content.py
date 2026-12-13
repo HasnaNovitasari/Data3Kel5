@@ -60,15 +60,15 @@ KAMUS = [
 # ---------------------------------------------------------------- rumusan masalah
 RM = [
     ("Karakteristik data", "Bagaimana karakteristik data pasien dan sebaran kasus stroke pada dataset?",
-     "Hanya 4,9% pasien yang stroke; BMI kosong diisi, bukan dibuang.", "views/profil.py"),
+     "Hanya 4,9% pasien yang stroke; BMI kosong diisi, bukan dibuang.", "profil.py"),
     ("Perbedaan pasien", "Bagaimana perbedaan karakteristik antara pasien stroke dan non-stroke?",
-     "Pasien stroke jauh lebih tua dan lebih sering punya penyakit penyerta.", "views/risiko.py"),
+     "Pasien stroke jauh lebih tua dan lebih sering punya penyakit penyerta.", "risiko.py"),
     ("Data timpang", "Metode penanganan ketidakseimbangan kelas apa yang paling sesuai untuk setiap model?",
-     "Berbeda untuk tiap model; tidak ada satu cara terbaik.", "views/timpang.py"),
+     "Berbeda untuk tiap model; tidak ada satu cara terbaik.", "timpang.py"),
     ("Model terbaik", "Model mana yang paling baik mendeteksi pasien stroke setelah tuning hyperparameter dan threshold?",
-     "Random Forest: 39 dari 50 pasien stroke tertangkap.", "views/model.py"),
+     "Random Forest: 39 dari 50 pasien stroke tertangkap.", "model.py"),
     ("Faktor penting", "Variabel apa yang paling berkontribusi dalam prediksi stroke?",
-     "Usia, disusul kadar glukosa, penyakit jantung, dan hipertensi.", "views/faktor.py"),
+     "Usia, disusul kadar glukosa, penyakit jantung, dan hipertensi.", "faktor.py"),
 ]
 
 RESAMPLING_CARDS = [
