@@ -291,11 +291,8 @@ def table(df, sel=None, best_cols=(), fmt_map=None, high_is_best=True):
 
 
 def next_page(path, label):
-    st.write("")
-    _, c = st.columns([1.5, 1])
-    with c:
-        st.page_link(path, label=f"Lanjut ke: {label}", icon=":material/arrow_forward:")
-
+    path = path.removeprefix("views/")
+    st.page_link(path, label=f"Lanjut ke: {label}", icon=":material/arrow_forward:")
 
 def footer():
     st.markdown('<div class="foot">Final Project Data Mining dan Visualisasi B · Statistika ITS · Kelompok 5 · '
