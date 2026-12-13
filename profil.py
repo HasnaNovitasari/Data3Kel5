@@ -83,5 +83,5 @@ with t2:
 ui.insight(f"Usia pasien sangat beragam ({ui.fmt(f['age_min'], 2)}–{ui.fmt(f['age_max'], 0)} tahun), sedangkan kadar gula darah "
            "punya <b>dua puncak</b>, sekitar 70–110 dan 200–220 mg/dL. Kasus stroke hanya sedikit, sehingga perlu "
            "perhatian khusus saat melatih model.")
-ui.next_page("views/risiko.py", "Siapa yang Lebih Berisiko?")
+ui.next_page("risiko.py", "Siapa yang Lebih Berisiko?")
 ui.footer()
