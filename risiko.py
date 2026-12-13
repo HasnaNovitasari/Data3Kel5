@@ -140,5 +140,5 @@ with st.expander("Untuk yang ingin lebih teknis: korelasi antarvariabel"):
 
 ui.insight("Usia adalah pembeda paling jelas, disusul <b>penyakit jantung, hipertensi, dan gula darah tinggi</b>. "
            "Status menikah dan pekerjaan terlihat berbeda, tetapi sebagian besar karena ikut terbawa usia.")
-ui.next_page("rapikan.py", "Merapikan Data")
+ui.next_page("timpang.py", "Ketimpangan Kelas")
 ui.footer()
