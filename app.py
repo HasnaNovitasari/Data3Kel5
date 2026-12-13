@@ -36,6 +36,5 @@ pg = st.navigation(
     position="sidebar",
 )
 
-inject_css()
-sidebar_brand()
+css()
 pg.run()
