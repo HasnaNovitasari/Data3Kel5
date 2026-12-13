@@ -12,7 +12,7 @@ import plotly.io as pio
 import streamlit as st
 
 BASE = Path(__file__).resolve().parent
-DATA, ASSETS = BASE / "app_data", BASE / "assets"
+DATA, ASSETS = BASE, BASE
 
 # ---------------------------------------------------------------- palet
 GREEN, GREEN_DARK, GREEN_SOFT = "#2E8B6E", "#1F5F4B", "#E3F4EA"
